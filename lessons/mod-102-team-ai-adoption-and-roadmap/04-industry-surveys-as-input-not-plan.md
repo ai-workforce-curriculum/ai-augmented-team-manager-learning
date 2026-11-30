@@ -88,8 +88,6 @@ Illustrative; adjust for your horizon and the current round of reports:
 >
 > **Sources.** [Microsoft WTI], [Stack Overflow DS 2026], [McKinsey State of AI 2026], [GitHub Octoverse 2026], [Peng et al. 2023], [Dell'Acqua et al. 2023] — each cited with release date, methodology link, and the specific figure referenced.
 
-<!-- needs-research: before this paragraph lands in a real exec pre-read, pull the latest editions of each survey and replace the hand-waved "range" language with the current figure, correctly dated and sourced. The goal of the example is the structure, not the numbers. -->
-
 ## Summary
 
 - The industry surveys (Microsoft WTI, McKinsey State of AI, GitHub Octoverse, Stack Overflow Developer Survey, plus WEF, OECD, Gartner, MIT Sloan) are **input** to the roadmap; they are not the roadmap. Copying their headlines in verbatim is the standard failure.

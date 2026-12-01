@@ -42,12 +42,12 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 | AI Startup | Evidence of where AI changes the economics of a job, which is where the product and hiring bets are | Decisions about which AI tools the company adopts and how roles change, plus the training and time to adapt | [Startup Operations & Governance](https://github.com/ai-startup-curriculum/startup-operations-governance-curriculum) |
 | AI Governance | How AI is actually being used on the ground, including the shadow uses policy hasn't caught up with | Clear rules on what may be shared with which tools, and which uses need review, written so people can follow them | [Agentic Safety & Red-Team Engineer](https://github.com/ai-governance-curriculum/agentic-safety-engineer-learning) |
 | AI Engineering | Workflow requirements and failure reports from daily use, which tell builders what to fix and what to build next | Tools, agents, and integrations that fit how people actually work, with sensible defaults and guardrails | [Agent Platform Engineer](https://github.com/ai-engineering-curriculum/agent-platform-engineer-learning) |
-| ML Engineering | Concrete examples of where model quality falls short on real tasks, the raw material for better evals and training data | Models that are better at real work, plus honest documentation of what they're bad at | [Staff Machine Learning Engineer](https://github.com/ml-engineering-curriculum/staff-ml-engineer-learning) |
+| ML Engineering | Concrete examples of where model quality falls short on real tasks, the raw material for better evals and training data | Models that are better at real work, plus honest documentation of what they're bad at | [Computer Vision Engineer](https://github.com/ml-engineering-curriculum/computer-vision-engineer-learning) |
 | AI Infrastructure | Real usage patterns and pain points (latency, limits, outages) from people whose day depends on the tools | Reliable, fast, well-documented AI tools with clear limits, so a working day doesn't stall on an outage or a rate limit | [AI Infrastructure Team Lead](https://github.com/AI-Infra-Curriculum/ai-infra-team-lead-learning) |
 
 ## Your ladder
 
-- **Before this role:** [AI-Augmented Product Manager](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning)
+- **Before this role:** [AI-Augmented Consultant](https://github.com/ai-workforce-curriculum/ai-augmented-consultant-learning), [AI-Augmented Product Manager](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning), [Prompt Engineer](https://github.com/ai-workforce-curriculum/prompt-engineer-learning)
 - **After this role:** [AI Enablement Lead](https://github.com/ai-workforce-curriculum/ai-enablement-lead-learning)
 
 ## Scenario: One model upgrade, six orgs
